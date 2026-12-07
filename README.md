@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/sharkglemanagement-lang/rupee/main/rupee-logo.bmp" alt="RUPEE logo" width="180">
 </p>
 
-# RUPEE — LARP Community Enhanced Fork
-
 # RUPEE
 
 RUPEE is a Windows x64 compatibility runtime and launcher for running supported Xbox builds through a desktop interface.
